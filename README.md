@@ -12,6 +12,10 @@ Simulation only, no hardware. The wake model and the individual strategies come 
 (Preiss et al. 2017, Hönig et al. 2018, Shi et al. 2020). The contribution is the confidence-driven blend,
 a conflict override for head-on approaches, and a controlled test under model mismatch.
 
+![UA-ADC 2x2 Comparison Demo](docs/demo.gif)
+
+*`2×2` quad-view demo (`30 s` loop): **1)** Vertical Swap (`N=2`), **2)** Orbit Stack (`N=8`), **3)** Crossing Streams (`N=8`), **4)** Hover Column under `3×` wake mismatch — re-render with `python tools/make_demo_gif.py`.*
+
 ---
 
 ## 1. Setup (Windows)
